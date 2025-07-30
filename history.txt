@@ -88,3 +88,4 @@
 2025-05-28 21:56:49 add changelog
 2025-01-07 03:25:41 better error handling
 2025-12-09 18:01:33 reorganize files
+2025-07-30 14:14:14 optimize function
